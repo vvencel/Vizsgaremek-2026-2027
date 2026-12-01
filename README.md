@@ -33,6 +33,7 @@ Egy első sorban kisebb városok számára létrehozott alkalmazás, amely lehet
 | Modul | Funkció |
 |---|---|
 | Felhasználók | Adminisztrátor és értékesítő szerepkör |
+| ... | ... |
 
 
 ## Rendszerarchitektúra
@@ -174,6 +175,10 @@ AutoProject/
 
 ## Dokumentáció és források
 
+- [Express útvonalkezelés](https://expressjs.com/en/guide/routing/)
+- [React hivatalos oktatóanyag](https://react.dev/learn)
+- [MySQL tranzakciók](https://dev.mysql.com/doc/refman/8.4/en/innodb-transaction-model.html)
+- [Docker Compose](https://docs.docker.com/compose/gettingstarted/)
 
 ## Projektcsapat és feladatmegosztás
 | Szerepkör | Elsődleges feladat |

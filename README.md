@@ -142,7 +142,7 @@ A **"szavazatok"** tábla egy közösségi funkciót lát el, amelyben a lakosok
 Egy felhasználó csak egyszer szavazhat egy ügyre.
 </details>
 
-## API-terv
+## REST API-terv
 
 
 ## React-felület

@@ -1,15 +1,32 @@
 # Vizsgaremek-2026-2027
 
-## Városi Hibabejelentő Rendszer
+# Városi Hibabejelentő Rendszer
 
 **Résztvevők:** Vizer Vencel, Stiener Máté Bendegúz
 
-<ins>1. A projektről:<ins>
+## Tartalomjegyzék
+
+1. [A projekt célja](#a-projekt-célja)
+2. [Funkcionális követelmények](#funkcionális-követelmények)
+3. [Rendszerarchitektúra](#rendszerarchitektúra)
+4. [Adatmodell](#adatmodell)
+5. [Egyed–kapcsolat diagram](#egyedkapcsolat-diagram)
+6. [Adatbázistáblák](#adatbázistáblák)
+7. [REST API terv](#rest-api-terv)
+8. [React felület](#react-felület)
+9. [Projektstruktúra](#projektstruktúra)
+10. [Dokumentáció és források](#dokumentáció-és-források)
+11. [Projektcsapat és feladatmegosztás](#projektcsapat-és-feladatmegosztás)
+12. [Telepítés és futtatás](#telepítés-és-futtatás)
+
+---
+
+## A projekt célja
 
 Egy első sorban kisebb városok számára létrehozott alkalmazás, amely lehetőséget nyújt a település lakói számára, hogy különféle közmű-szolgáltatásokkal kapcsolatos, közvetlen életveszélyt nem jelentő problémákat jelentsenek be a városi önkormányzat számára. Az önkormányzat munkatársai az alkalmazáson keresztül nyomon követhetik a városban kialakuló szolgáltatásokkal kapcsolatos rendellenességeket, a bejelentések státuszát, és priorizálhatják az egyes eseteket.
 
 
-<ins>2. A rendszer adatmodelljének felépítése:<ins>
+## A rendszer adatmodelljének felépítése:<ins>
 
 Az alkalmazás adatbázisának központi magja a **"bejelentések"** tábla. Ebben tárolódik a bejelentést író **felhasználó azonosítója**, a bejelentett **eset kategóriája**, a kategória alapú **prioritásának azonosítója**, a **bejelentés státusza**, a **városrész/kerület azonosítója**, amelyből a bejelentés érkezett, a **bejelentés közigazgatási címe** (közterület neve és épületszám), egy **rövid leírás** a bejelentésről, és a **bejelentés létrehozásának időpontja**.
 

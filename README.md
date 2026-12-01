@@ -4,12 +4,12 @@
 
 **Résztvevők:** Vizer Vencel, Stiener Máté Bendegúz
 
-<ins>A projektről:<ins>
+<ins>1. A projektről:<ins>
 
 Egy első sorban kisebb városok számára létrehozott alkalmazás, amely lehetőséget nyújt a település lakói számára, hogy különféle közmű-szolgáltatásokkal kapcsolatos, közvetlen életveszélyt nem jelentő problémákat jelentsenek be a városi önkormányzat számára. Az önkormányzat munkatársai az alkalmazáson keresztül nyomon követhetik a városban kialakuló szolgáltatásokkal kapcsolatos rendellenességeket, a bejelentések státuszát, és priorizálhatják az egyes eseteket.
 
 
-<ins>A rendszer adatmodelljének felépítése:<ins>
+<ins>2. A rendszer adatmodelljének felépítése:<ins>
 
 Az alkalmazás adatbázisának központi magja a **"bejelentések"** tábla. Ebben tárolódik a bejelentést író **felhasználó azonosítója**, a bejelentett **eset kategóriája**, a kategória alapú **prioritásának azonosítója**, a **bejelentés státusza**, a **városrész/kerület azonosítója**, amelyből a bejelentés érkezett, a **bejelentés közigazgatási címe** (közterület neve és épületszám), egy **rövid leírás** a bejelentésről, és a **bejelentés létrehozásának időpontja**.
 

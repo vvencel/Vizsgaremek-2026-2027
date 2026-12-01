@@ -32,7 +32,7 @@ Egy első sorban kisebb városok számára létrehozott alkalmazás, amely lehet
 
 | Modul | Funkció |
 |---|---|
-| Felhasználók | Adminisztrátor és értékesítő szerepkör |
+| Felhasználók | Adminisztrátor és lakos szerepkör |
 | ... | ... |
 
 

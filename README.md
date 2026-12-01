@@ -37,7 +37,12 @@ Egy első sorban kisebb városok számára létrehozott alkalmazás, amely lehet
 
 
 ## Rendszerarchitektúra
-
+```mermaid
+flowchart TD
+    R["React frontend"] -->|"HTTP / JSON"| N["Node.js + Express REST API"]
+    N -->|"SQL"| M[("MySQL")]
+    P["phpMyAdmin"] --> M
+```
 
 ## A rendszer adatmodelljének felépítése<ins>
 

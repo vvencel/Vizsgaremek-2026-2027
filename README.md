@@ -64,6 +64,8 @@ A belső kommunikációt szolgálja a **"megjegyzések"** tábla, amelyben táro
 
 A **"szavazatok"** tábla egy közösségi funkciót lát el, amelyben a lakosok jelezhetik, ha egy adott hiba őket is érinti, ezzel segítve az önkormányzat munkáját a hiba skálájának felmérésében. Ez a reláció tárolja a **bejelentés azonosítóját**, amelyre a szavazatok érkeznek, a **felhasználók azonosítóját**, akik szavaztak a bejelentésre (egy esetre egy felhasználó csak egyszer szavazhat), a szavazás **létrehozásának dátumát**, illetve az esetre beérkezett szavaztok számát.
 
+<img width="1619" height="905" alt="adatmodell" src="https://github.com/user-attachments/assets/8a059676-a519-446e-826d-394d5dc94603" />
+
 
 ## Egyed-kapcsolat - diagram
 
